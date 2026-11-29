@@ -15,14 +15,14 @@
         "preference": 10,
         "hostname": "sepe-es.mail.protection.outlook.com",
         "addresses": [
-          "2a01:111:f403:ca09::26",
-          "2a01:111:f403:ca38::8",
-          "2a01:111:f403:ca38::a",
-          "2a01:111:f403:ca3c::a",
-          "52.101.103.143",
-          "52.101.103.36",
-          "52.101.209.28",
-          "52.101.68.8"
+          "2a01:111:f403:c967::8",
+          "2a01:111:f403:ca04::10",
+          "2a01:111:f403:ca09::24",
+          "2a01:111:f403:ca21::a",
+          "52.101.103.39",
+          "52.101.185.21",
+          "52.101.73.145",
+          "52.101.73.155"
         ]
       },
       {
@@ -47,7 +47,10 @@
         ]
       }
     ],
-    "warnings": []
+    "warnings": [
+      "The resolution lifetime expired after 2.100 seconds: Server Do53:127.0.0.53@53 answered The DNS operation timed out.",
+      "The reverse DNS of 192.187.23.240 is correo1.empleate.gob.es, but the A/AAAA DNS records for correo1.empleate.gob.es do not resolve to 192.187.23.240"
+    ]
   },
   "spf": {
     "record": "v=spf1 ip4:192.187.23.248/31 ip4:192.187.23.240 include:spf.protection.outlook.com ~all",

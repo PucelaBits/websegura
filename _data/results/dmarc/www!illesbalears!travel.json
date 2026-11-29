@@ -4,10 +4,10 @@
   "dnssec": false,
   "ns": {
     "hostnames": [
-      "ns23.digicertdns.net",
       "ns25.digicertdns.net",
-      "ns21.digicertdns.com",
       "ns20.digicertdns.com",
+      "ns23.digicertdns.net",
+      "ns21.digicertdns.com",
       "ns22.digicertdns.com",
       "ns24.digicertdns.net"
     ],
@@ -19,15 +19,14 @@
         "preference": 1,
         "hostname": "smtp.google.com",
         "addresses": [
-          "142.251.167.26",
-          "142.251.179.26",
-          "142.251.179.27",
-          "172.253.62.26",
-          "172.253.62.27",
-          "2607:f8b0:4004:c23::1a",
-          "2607:f8b0:4004:c25::1b",
-          "2607:f8b0:4004:c27::1b",
-          "2607:f8b0:4004:c29::1a"
+          "142.250.142.26",
+          "142.250.142.27",
+          "172.217.217.27",
+          "172.217.78.26",
+          "172.217.78.27",
+          "2607:f8b0:4023:1c01::1a",
+          "2607:f8b0:4023:1c01::1b",
+          "2607:f8b0:4023:1c07::1b"
         ]
       }
     ],

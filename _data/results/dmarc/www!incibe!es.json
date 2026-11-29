@@ -16,21 +16,24 @@
     "hosts": [
       {
         "preference": 10,
-        "hostname": "correo.incibe.es",
+        "hostname": "smtp.incibe.es",
         "addresses": [
-          "195.53.165.148"
+          "195.53.165.181"
         ]
       },
       {
         "preference": 20,
-        "hostname": "correo2.incibe.es",
+        "hostname": "smtp2.incibe.es",
         "addresses": [
-          "193.146.253.57",
-          "195.53.165.57"
+          "193.146.253.181"
         ]
       }
     ],
-    "warnings": []
+    "warnings": [
+      "The domain 181.red-195-53-165.customer.static.ccgg.telefonica.net does not exist",
+      "The reverse DNS of 195.53.165.181 is 181.red-195-53-165.customer.static.ccgg.telefonica.net, but the A/AAAA DNS records for 181.red-195-53-165.customer.static.ccgg.telefonica.net do not resolve to 195.53.165.181",
+      "193.146.253.181 does not have any reverse DNS (PTR) records"
+    ]
   },
   "spf": {
     "record": "v=spf1 mx ip4:193.146.253.148 ip4:195.53.165.57 -all",
@@ -40,11 +43,11 @@
     "parsed": {
       "pass": [
         {
-          "value": "correo.incibe.es",
+          "value": "smtp.incibe.es",
           "mechanism": "mx"
         },
         {
-          "value": "correo2.incibe.es",
+          "value": "smtp2.incibe.es",
           "mechanism": "mx"
         },
         {

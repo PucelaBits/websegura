@@ -4,10 +4,10 @@
   "dnssec": false,
   "ns": {
     "hostnames": [
-      "ns3.gestiondecuenta.com",
-      "ns2.gestiondecuenta.com",
       "ns4.gestiondecuenta.com",
-      "ns.gestiondecuenta.com"
+      "ns3.gestiondecuenta.com",
+      "ns.gestiondecuenta.com",
+      "ns2.gestiondecuenta.com"
     ],
     "warnings": []
   },
@@ -17,16 +17,16 @@
         "preference": 10,
         "hostname": "mx-01-eu-central-1.prod.hydra.sophos.com",
         "addresses": [
-          "18.156.45.105",
-          "18.193.9.8"
+          "18.198.106.84",
+          "3.127.181.152"
         ]
       },
       {
         "preference": 20,
         "hostname": "mx-02-eu-central-1.prod.hydra.sophos.com",
         "addresses": [
-          "18.156.45.105",
-          "18.193.9.8"
+          "18.198.106.84",
+          "3.127.181.152"
         ]
       }
     ],

@@ -5,9 +5,9 @@
   "ns": {
     "hostnames": [
       "ns2.gestiondecuenta.com",
+      "ns4.gestiondecuenta.com",
       "ns3.gestiondecuenta.com",
-      "ns.gestiondecuenta.com",
-      "ns4.gestiondecuenta.com"
+      "ns.gestiondecuenta.com"
     ],
     "warnings": []
   },
@@ -17,16 +17,16 @@
         "preference": 10,
         "hostname": "mx-01-eu-central-1.prod.hydra.sophos.com",
         "addresses": [
-          "18.156.45.105",
-          "18.193.9.8"
+          "18.198.106.84",
+          "3.127.181.152"
         ]
       },
       {
         "preference": 20,
         "hostname": "mx-02-eu-central-1.prod.hydra.sophos.com",
         "addresses": [
-          "3.120.52.27",
-          "54.93.75.155"
+          "18.198.106.84",
+          "3.127.181.152"
         ]
       }
     ],
@@ -66,7 +66,7 @@
       "include": [
         {
           "domain": "_spf-eu.ionos.com",
-          "record": "v=spf1 ip4:212.227.126.128/25 ip4:82.165.159.0/26 ip4:212.227.15.0/25 ip4:212.227.17.0/27 ip4:217.72.192.64/26 ip4:185.48.116.13/32 ip4:212.227.25.128/25 ip6:2001:8d8:5c2::/64 ip6:2001:8d8:5c5::/64 ?all",
+          "record": "v=spf1 ip4:212.227.126.128/25 ip4:82.165.159.0/26 ip4:212.227.15.0/25 ip4:212.227.17.0/27 ip4:217.72.192.64/26 ip4:212.227.25.128/25 ip6:2001:8d8:5c2::/64 ip6:2001:8d8:5c5::/64 ?all",
           "dns_lookups": 0,
           "parsed": {
             "pass": [
@@ -88,10 +88,6 @@
               },
               {
                 "value": "217.72.192.64/26",
-                "mechanism": "ip4"
-              },
-              {
-                "value": "185.48.116.13/32",
                 "mechanism": "ip4"
               },
               {
@@ -119,7 +115,7 @@
         },
         {
           "domain": "_spf_eucentral1.prod.hydra.sophos.com",
-          "record": "v=spf1 ip4:94.140.18.0/24 ip4:35.159.27.8/30 ip4:35.159.27.28/30 ip4:35.159.27.32/30 ip4:35.159.27.48/29 ip4:35.159.27.160/28 ~all",
+          "record": "v=spf1 ip4:94.140.18.0/24 ip4:35.159.27.8/30 ip4:35.159.27.28/30 ip4:35.159.27.32/30 ip4:35.159.27.48/29 ip4:35.159.27.160/28 ip4:52.29.100.147/32 ip4:52.58.166.242/32 ~all",
           "dns_lookups": 0,
           "parsed": {
             "pass": [
@@ -145,6 +141,14 @@
               },
               {
                 "value": "35.159.27.160/28",
+                "mechanism": "ip4"
+              },
+              {
+                "value": "52.29.100.147/32",
+                "mechanism": "ip4"
+              },
+              {
+                "value": "52.58.166.242/32",
                 "mechanism": "ip4"
               }
             ],

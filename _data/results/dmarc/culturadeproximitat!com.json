@@ -4,8 +4,8 @@
   "dnssec": false,
   "ns": {
     "hostnames": [
-      "ns3.dnsxperta.com",
       "ns1.dnsxperta.com",
+      "ns3.dnsxperta.com",
       "ns2.dnsxperta.com"
     ],
     "warnings": []
@@ -15,12 +15,18 @@
       {
         "preference": 5,
         "hostname": "mx1.filterantispam.com",
-        "addresses": []
+        "addresses": [
+          "104.219.250.37",
+          "203.161.32.252"
+        ]
       },
       {
         "preference": 5,
         "hostname": "mx2.filterantispam.com",
-        "addresses": []
+        "addresses": [
+          "104.219.250.37",
+          "203.161.32.252"
+        ]
       },
       {
         "preference": 10,
@@ -31,8 +37,12 @@
       }
     ],
     "warnings": [
-      "All nameservers failed to answer the query mx1.filterantispam.com. IN A: Server Do53:1.0.0.1@53 answered SERVFAIL",
-      "The resolution lifetime expired after 3.100 seconds: Server Do53:1.0.0.1@53 answered The DNS operation timed out."
+      "The reverse DNS of 104.219.250.37 is nc-ph-3812.web-hosting.com, but the A/AAAA DNS records for nc-ph-3812.web-hosting.com do not resolve to 104.219.250.37",
+      "The reverse DNS of 203.161.32.252 is nc-ph-3791.web-hosting.com, but the A/AAAA DNS records for nc-ph-3791.web-hosting.com do not resolve to 203.161.32.252",
+      "The reverse DNS of 104.219.250.37 is nc-ph-3812.web-hosting.com, but the A/AAAA DNS records for nc-ph-3812.web-hosting.com do not resolve to 104.219.250.37",
+      "The reverse DNS of 203.161.32.252 is nc-ph-3791.web-hosting.com, but the A/AAAA DNS records for nc-ph-3791.web-hosting.com do not resolve to 203.161.32.252",
+      "The resolution lifetime expired after 2.100 seconds: Server Do53:127.0.0.53@53 answered The DNS operation timed out.",
+      "The reverse DNS of 134.0.12.251 is vxmae-32.srv.cat, but the A/AAAA DNS records for vxmae-32.srv.cat do not resolve to 134.0.12.251"
     ]
   },
   "spf": {

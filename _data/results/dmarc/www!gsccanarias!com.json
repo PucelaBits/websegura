@@ -3,12 +3,30 @@
   "base_domain": "gsccanarias.com",
   "dnssec": false,
   "ns": {
-    "hostnames": [],
-    "error": "All nameservers failed to answer the query gsccanarias.com. IN NS: Server Do53:1.0.0.1@53 answered SERVFAIL"
+    "hostnames": [
+      "ns2.dns-servicios.es",
+      "ns1.dns-servicios.es"
+    ],
+    "warnings": []
   },
   "mx": {
-    "hosts": [],
-    "error": "All nameservers failed to answer the query gsccanarias.com. IN MX: Server Do53:1.0.0.1@53 answered SERVFAIL"
+    "hosts": [
+      {
+        "preference": 5,
+        "hostname": "gsccanarias-com.mail.protection.outlook.com",
+        "addresses": [
+          "2a01:111:f403:c967::8",
+          "2a01:111:f403:c967::a",
+          "2a01:111:f403:ca38::8",
+          "2a01:111:f403:ca48::10",
+          "52.101.185.114",
+          "52.101.68.10",
+          "52.101.73.126",
+          "52.101.73.153"
+        ]
+      }
+    ],
+    "warnings": []
   },
   "spf": {
     "record": "v=spf1 include:spf.protection.outlook.com a:notification.fortinet.net ip4:212.170.226.142 -all",

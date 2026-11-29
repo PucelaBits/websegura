@@ -5,9 +5,9 @@
   "ns": {
     "hostnames": [
       "ns4.dinahosting.com",
-      "ns.dinahosting.com",
       "ns3.dinahosting.com",
-      "ns2.dinahosting.com"
+      "ns2.dinahosting.com",
+      "ns.dinahosting.com"
     ],
     "warnings": []
   },
@@ -17,21 +17,18 @@
         "preference": 10,
         "hostname": "mail.donostia.eus",
         "addresses": [
-          "0.0.0.0"
+          "82.130.212.7"
         ]
       },
       {
         "preference": 20,
         "hostname": "mail2.donostia.eus",
         "addresses": [
-          "0.0.0.0"
+          "82.130.212.18"
         ]
       }
     ],
-    "warnings": [
-      "0.0.0.0 does not have any reverse DNS (PTR) records",
-      "0.0.0.0 does not have any reverse DNS (PTR) records"
-    ]
+    "warnings": []
   },
   "spf": {
     "record": "v=spf1 mx ip4:82.130.212.3 ip4:82.130.212.9 -all",

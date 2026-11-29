@@ -10,23 +10,8 @@
     "warnings": []
   },
   "mx": {
-    "hosts": [
-      {
-        "preference": 10,
-        "hostname": "mxa-00a46c01.gslb.pphosted.com",
-        "addresses": [
-          "66.159.244.181"
-        ]
-      },
-      {
-        "preference": 10,
-        "hostname": "mxb-00a46c01.gslb.pphosted.com",
-        "addresses": [
-          "66.159.244.181"
-        ]
-      }
-    ],
-    "warnings": []
+    "hosts": [],
+    "error": "The resolution lifetime expired after 3.100 seconds: Server Do53:1.0.0.1@53 answered The DNS operation timed out."
   },
   "spf": {
     "record": "v=spf1 include:spf-00a46c01.pphosted.com ~all",
