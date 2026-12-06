@@ -4,10 +4,10 @@
   "dnssec": false,
   "ns": {
     "hostnames": [
-      "ns.juntadeandalucia.es",
       "ns4.juntadeandalucia.es",
       "ns3.juntadeandalucia.es",
-      "ns1.juntadeandalucia.es"
+      "ns1.juntadeandalucia.es",
+      "ns.juntadeandalucia.es"
     ],
     "warnings": []
   },
@@ -26,7 +26,7 @@
     "warnings": []
   },
   "spf": {
-    "record": "v=spf1 ip4:217.12.27.153 ip4:217.12.27.75 ip4:217.12.26.60 ip4:217.12.26.61 ip4:217.12.27.157 ip4:217.12.27.158 ip4:217.12.27.159 ip4:217.12.27.160 include:spf.andalucia.org include:_spf.act-on.net include:amazonses.com include:spf.protection.outlook.com include:spf.tmes.trendmicro.eu ~all",
+    "record": "v=spf1 ip4:217.12.27.153 ip4:217.12.27.75 ip4:217.12.26.60 ip4:217.12.26.61 ip4:217.12.27.157 ip4:217.12.27.158 ip4:217.12.27.159 ip4:217.12.27.160 include:spf.andalucia.org include:_spf.act-on.net include:amazonses.com include:spf.protection.outlook.com include:spf.tmes.trendmicro.eu -all",
     "valid": true,
     "dns_lookups": 7,
     "warnings": [
@@ -385,7 +385,7 @@
       ],
       "redirect": null,
       "exp": null,
-      "all": "softfail"
+      "all": "fail"
     }
   },
   "dmarc": {

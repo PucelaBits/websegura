@@ -15,8 +15,8 @@
         "preference": 1,
         "hostname": "aspmx.l.google.com",
         "addresses": [
-          "142.250.142.27",
-          "2607:f8b0:4023:1c03::1a"
+          "142.250.142.26",
+          "2607:f8b0:4023:1c07::1a"
         ]
       },
       {
@@ -24,7 +24,7 @@
         "hostname": "alt1.aspmx.l.google.com",
         "addresses": [
           "192.179.30.27",
-          "2607:f8b0:4023:200f::1a"
+          "2607:f8b0:4023:200f::1b"
         ]
       },
       {
@@ -39,8 +39,8 @@
         "preference": 10,
         "hostname": "alt3.aspmx.l.google.com",
         "addresses": [
-          "172.253.145.26",
-          "2607:f8b0:4023:3003::1b"
+          "172.253.145.27",
+          "2607:f8b0:4023:3003::1a"
         ]
       },
       {
@@ -48,14 +48,14 @@
         "hostname": "alt4.aspmx.l.google.com",
         "addresses": [
           "172.253.135.27",
-          "2607:f8b0:4023:1015::1b"
+          "2607:f8b0:4023:1015::1a"
         ]
       }
     ],
     "warnings": []
   },
   "spf": {
-    "record": "v=spf1 mx ip4:195.53.27.99 a:smail.utrera.org include:_spf.google.com ~all",
+    "record": "v=spf1 mx ip4:195.53.27.99 ip4:85.50.107.177 a:smail.utrera.org include:_spf.google.com ~all",
     "valid": true,
     "dns_lookups": 3,
     "warnings": [],
@@ -86,7 +86,11 @@
           "mechanism": "ip4"
         },
         {
-          "value": "195.53.27.99",
+          "value": "85.50.107.177",
+          "mechanism": "ip4"
+        },
+        {
+          "value": "85.50.107.177",
           "mechanism": "a"
         }
       ],

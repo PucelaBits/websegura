@@ -5,9 +5,9 @@
   "ns": {
     "hostnames": [
       "ns4.dinahosting.com",
+      "ns.dinahosting.com",
       "ns3.dinahosting.com",
-      "ns2.dinahosting.com",
-      "ns.dinahosting.com"
+      "ns2.dinahosting.com"
     ],
     "warnings": []
   },
@@ -17,16 +17,16 @@
         "preference": 10,
         "hostname": "aspmx.l.google.com",
         "addresses": [
-          "142.250.142.26",
-          "2607:f8b0:4023:1c01::1a"
+          "142.250.142.27",
+          "2607:f8b0:4023:1c07::1b"
         ]
       },
       {
         "preference": 20,
         "hostname": "alt1.aspmx.l.google.com",
         "addresses": [
-          "192.179.30.27",
-          "2607:f8b0:4023:200f::1b"
+          "192.179.30.26",
+          "2607:f8b0:4023:200f::1a"
         ]
       },
       {
@@ -41,7 +41,7 @@
         "preference": 40,
         "hostname": "alt2.aspmx.l.google.com",
         "addresses": [
-          "172.217.216.27",
+          "172.217.216.26",
           "2607:f8b0:4023:2803::1b"
         ]
       },
@@ -65,8 +65,8 @@
         "preference": 70,
         "hostname": "aspmx5.googlemail.com",
         "addresses": [
-          "172.253.135.27",
-          "2607:f8b0:4023:1015::1a"
+          "172.253.135.26",
+          "2607:f8b0:4023:1015::1b"
         ]
       }
     ],

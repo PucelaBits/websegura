@@ -4,9 +4,9 @@
   "dnssec": false,
   "ns": {
     "hostnames": [
-      "ns3.almazena.com",
       "ns1.almazena.com",
-      "ns2.almazena.com"
+      "ns2.almazena.com",
+      "ns3.almazena.com"
     ],
     "warnings": []
   },
@@ -15,12 +15,12 @@
       {
         "preference": 0,
         "hostname": "mail.aytoyebes.es",
-        "addresses": []
+        "addresses": [
+          "185.177.154.188"
+        ]
       }
     ],
-    "warnings": [
-      "The resolution lifetime expired after 3.100 seconds: Server Do53:1.0.0.1@53 answered The DNS operation timed out."
-    ]
+    "warnings": []
   },
   "spf": {
     "record": "v=spf1 a mx include:almazena.com include:spf.profesionalhosting.com -all",

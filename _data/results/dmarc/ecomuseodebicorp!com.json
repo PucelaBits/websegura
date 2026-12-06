@@ -4,8 +4,8 @@
   "dnssec": false,
   "ns": {
     "hostnames": [
-      "ns50312.webempresa.eu",
-      "ns50311.webempresa.eu"
+      "ns50311.webempresa.eu",
+      "ns50312.webempresa.eu"
     ],
     "warnings": []
   },
@@ -305,10 +305,19 @@
                   "include": [
                     {
                       "domain": "_spf.nfco-mailout.com",
-                      "record": "v=spf1 include:_netblocks-pro.nfco-mailout.com include:_netblocks-atl.nfco-mailout.com ~all",
+                      "record": "v=spf1 include:_netblocks-pro.nfco-mailout.com include:_netblocks-atl.nfco-mailout.com ip4:206.188.219.139/32 ip4:206.188.219.143/32 ~all",
                       "dns_lookups": 2,
                       "parsed": {
-                        "pass": [],
+                        "pass": [
+                          {
+                            "value": "206.188.219.139/32",
+                            "mechanism": "ip4"
+                          },
+                          {
+                            "value": "206.188.219.143/32",
+                            "mechanism": "ip4"
+                          }
+                        ],
                         "neutral": [],
                         "softfail": [],
                         "fail": [],

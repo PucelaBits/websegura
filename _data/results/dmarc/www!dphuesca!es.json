@@ -4,8 +4,8 @@
   "dnssec": false,
   "ns": {
     "hostnames": [
-      "artemis.ttd.net",
-      "dns3.dphuesca.es"
+      "dns3.dphuesca.es",
+      "artemis.ttd.net"
     ],
     "warnings": []
   },
@@ -15,15 +15,15 @@
         "preference": 1,
         "hostname": "aspmx.l.google.com",
         "addresses": [
-          "173.194.65.27",
-          "2607:f8b0:4023:1c03::1b"
+          "172.217.78.27",
+          "2607:f8b0:4023:1c01::1b"
         ]
       },
       {
         "preference": 5,
         "hostname": "alt1.aspmx.l.google.com",
         "addresses": [
-          "192.179.30.27",
+          "192.179.30.26",
           "2607:f8b0:4023:200f::1a"
         ]
       },
@@ -32,14 +32,14 @@
         "hostname": "alt2.aspmx.l.google.com",
         "addresses": [
           "172.217.216.26",
-          "2607:f8b0:4023:2803::1a"
+          "2607:f8b0:4023:2803::1b"
         ]
       },
       {
         "preference": 10,
         "hostname": "alt3.aspmx.l.google.com",
         "addresses": [
-          "172.253.145.26",
+          "172.253.145.27",
           "2607:f8b0:4023:3003::1b"
         ]
       },
@@ -47,8 +47,8 @@
         "preference": 10,
         "hostname": "alt4.aspmx.l.google.com",
         "addresses": [
-          "172.253.135.27",
-          "2607:f8b0:4023:1015::1a"
+          "172.253.135.26",
+          "2607:f8b0:4023:1015::1b"
         ]
       }
     ],

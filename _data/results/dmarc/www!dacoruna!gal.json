@@ -4,11 +4,11 @@
   "dnssec": false,
   "ns": {
     "hostnames": [
-      "dns1.dicoruna.es",
-      "ns1.xunta.es",
-      "dns.dicoruna.es",
-      "ns1.dacoruna.gal",
       "ns2.xunta.es",
+      "ns1.dacoruna.gal",
+      "dns.dicoruna.es",
+      "ns1.xunta.es",
+      "dns1.dicoruna.es",
       "ns2.dacoruna.gal"
     ],
     "warnings": []
@@ -21,9 +21,12 @@
         "addresses": [
           "142.250.142.26",
           "142.250.142.27",
+          "172.217.217.27",
           "173.194.65.26",
+          "173.194.65.27",
           "2607:f8b0:4023:1c01::1a",
-          "2607:f8b0:4023:1c01::1b"
+          "2607:f8b0:4023:1c01::1b",
+          "2607:f8b0:4023:1c05::1a"
         ]
       }
     ],

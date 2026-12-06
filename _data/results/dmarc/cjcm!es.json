@@ -3,11 +3,8 @@
   "base_domain": "cjcm.es",
   "dnssec": false,
   "ns": {
-    "hostnames": [
-      "olivia.ns.cloudflare.com",
-      "trevor.ns.cloudflare.com"
-    ],
-    "warnings": []
+    "hostnames": [],
+    "error": "The resolution lifetime expired after 3.100 seconds: Server Do53:1.0.0.1@53 answered The DNS operation timed out."
   },
   "mx": {
     "hosts": [],
@@ -18,12 +15,12 @@
   "spf": {
     "record": null,
     "valid": false,
-    "error": "cjcm.es does not have a SPF TXT record"
+    "error": "The resolution lifetime expired after 3.100 seconds: Server Do53:1.0.0.1@53 answered The DNS operation timed out."
   },
   "dmarc": {
     "record": null,
     "valid": false,
     "location": null,
-    "error": "A DMARC record does not exist for this domain or its base domain"
+    "error": "The resolution lifetime expired after 3.100 seconds: Server Do53:1.0.0.1@53 answered The DNS operation timed out."
   }
 }

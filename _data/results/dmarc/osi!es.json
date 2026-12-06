@@ -36,19 +36,15 @@
     ]
   },
   "spf": {
-    "record": "v=spf1 mx ip4:193.146.253.148 ip4:195.53.165.57 -all",
+    "record": "v=spf1 ip4:195.53.165.148 ip4:193.146.253.148 ip4:195.53.165.57 mx -all",
     "valid": true,
     "dns_lookups": 1,
     "warnings": [],
     "parsed": {
       "pass": [
         {
-          "value": "smtp.incibe.es",
-          "mechanism": "mx"
-        },
-        {
-          "value": "smtp2.incibe.es",
-          "mechanism": "mx"
+          "value": "195.53.165.148",
+          "mechanism": "ip4"
         },
         {
           "value": "193.146.253.148",
@@ -57,6 +53,14 @@
         {
           "value": "195.53.165.57",
           "mechanism": "ip4"
+        },
+        {
+          "value": "smtp.incibe.es",
+          "mechanism": "mx"
+        },
+        {
+          "value": "smtp2.incibe.es",
+          "mechanism": "mx"
         }
       ],
       "neutral": [],

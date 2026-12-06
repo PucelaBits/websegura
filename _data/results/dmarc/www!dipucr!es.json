@@ -4,8 +4,8 @@
   "dnssec": false,
   "ns": {
     "hostnames": [
-      "dns5.cim.es",
       "dns7.cim.es",
+      "dns5.cim.es",
       "dns6.cim.es"
     ],
     "warnings": []
@@ -66,11 +66,11 @@
     }
   },
   "dmarc": {
-    "record": "v=DMARC1; p=none;",
+    "record": "v=DMARC1; p=none; rua=mailto:spamreport@cim.es;",
     "valid": true,
     "location": "dipucr.es",
     "warnings": [
-      "rua tag (destination for aggregate reports) not found"
+      "cim.es does not indicate that it accepts DMARC reports about dipucr.es - Authorization record not found: dipucr.es._report._dmarc.cim.es IN TXT \"v=DMARC1\""
     ],
     "tags": {
       "v": {
@@ -79,6 +79,10 @@
       },
       "p": {
         "value": "none",
+        "explicit": true
+      },
+      "rua": {
+        "value": "mailto:spamreport@cim.es",
         "explicit": true
       },
       "adkim": {
