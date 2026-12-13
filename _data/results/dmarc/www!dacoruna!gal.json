@@ -4,12 +4,12 @@
   "dnssec": false,
   "ns": {
     "hostnames": [
+      "ns2.dacoruna.gal",
       "ns2.xunta.es",
       "ns1.dacoruna.gal",
       "dns.dicoruna.es",
       "ns1.xunta.es",
-      "dns1.dicoruna.es",
-      "ns2.dacoruna.gal"
+      "dns1.dicoruna.es"
     ],
     "warnings": []
   },
@@ -19,14 +19,15 @@
         "preference": 10,
         "hostname": "smtp.google.com",
         "addresses": [
-          "142.250.142.26",
-          "142.250.142.27",
-          "172.217.217.27",
-          "173.194.65.26",
-          "173.194.65.27",
-          "2607:f8b0:4023:1c01::1a",
-          "2607:f8b0:4023:1c01::1b",
-          "2607:f8b0:4023:1c05::1a"
+          "142.251.179.26",
+          "142.251.179.27",
+          "173.194.45.26",
+          "2607:f8b0:4004:c1f::1a",
+          "2607:f8b0:4004:c1f::1b",
+          "2607:f8b0:4004:c21::1a",
+          "2607:f8b0:4004:c29::1a",
+          "64.233.180.26",
+          "64.233.180.27"
         ]
       }
     ],

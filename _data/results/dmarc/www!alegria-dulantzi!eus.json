@@ -3,11 +3,8 @@
   "base_domain": "alegria-dulantzi.eus",
   "dnssec": false,
   "ns": {
-    "hostnames": [
-      "ns1.dominioabsoluto.com",
-      "ns2.dominioabsoluto.com"
-    ],
-    "warnings": []
+    "hostnames": [],
+    "error": "The resolution lifetime expired after 3.100 seconds: Server Do53:1.0.0.1@53 answered The DNS operation timed out."
   },
   "mx": {
     "hosts": [
@@ -174,9 +171,9 @@
     }
   },
   "dmarc": {
-    "record": "v=DMARC1; p-none",
+    "record": null,
     "valid": false,
-    "location": "alegria-dulantzi.eus",
-    "error": "Error: Expected end_of_statement or tag_value at position 10 in: v=DMARC1; p-none"
+    "location": null,
+    "error": "The resolution lifetime expired after 3.100 seconds: Server Do53:1.0.0.1@53 answered The DNS operation timed out."
   }
 }

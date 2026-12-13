@@ -10,57 +10,8 @@
     "warnings": []
   },
   "mx": {
-    "hosts": [
-      {
-        "preference": 10,
-        "hostname": "aspmx.l.google.com",
-        "addresses": [
-          "172.217.217.27",
-          "2607:f8b0:4023:1c03::1a"
-        ]
-      },
-      {
-        "preference": 20,
-        "hostname": "alt1.aspmx.l.google.com",
-        "addresses": [
-          "192.179.30.26",
-          "2607:f8b0:4023:200f::1a"
-        ]
-      },
-      {
-        "preference": 20,
-        "hostname": "alt2.aspmx.l.google.com",
-        "addresses": [
-          "172.217.216.26",
-          "2607:f8b0:4023:2803::1a"
-        ]
-      },
-      {
-        "preference": 30,
-        "hostname": "aspmx2.googlemail.com",
-        "addresses": [
-          "192.179.30.26",
-          "2607:f8b0:4023:200f::1b"
-        ]
-      },
-      {
-        "preference": 30,
-        "hostname": "aspmx3.googlemail.com",
-        "addresses": [
-          "172.217.216.26",
-          "2607:f8b0:4023:2803::1b"
-        ]
-      },
-      {
-        "preference": 30,
-        "hostname": "aspmx5.googlemail.com",
-        "addresses": [
-          "172.253.135.26",
-          "2607:f8b0:4023:1015::1a"
-        ]
-      }
-    ],
-    "warnings": []
+    "hosts": [],
+    "error": "The resolution lifetime expired after 3.100 seconds: Server Do53:1.0.0.1@53 answered The DNS operation timed out."
   },
   "spf": {
     "record": "v=spf1 ip4:95.60.248.251 include:_spf.google.com ~all",

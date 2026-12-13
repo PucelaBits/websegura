@@ -3,16 +3,8 @@
   "base_domain": "juntaex.es",
   "dnssec": false,
   "ns": {
-    "hostnames": [
-      "ns1.acens.net",
-      "ns4.acens.net",
-      "ns2.acens.net",
-      "ns3.acens.net",
-      "ns2.dominioabsoluto.com",
-      "ns7.acens.net",
-      "ns1.dominioabsoluto.com"
-    ],
-    "warnings": []
+    "hostnames": [],
+    "error": "The resolution lifetime expired after 3.100 seconds: Server Do53:1.0.0.1@53 answered The DNS operation timed out."
   },
   "mx": {
     "hosts": [
@@ -27,21 +19,21 @@
         "preference": 5,
         "hostname": "mxb-009d9602.gslb.pphosted.com",
         "addresses": [
-          "66.159.245.103"
+          "66.159.247.27"
         ]
       },
       {
         "preference": 10,
         "hostname": "juntaex-es.mail.protection.outlook.com",
         "addresses": [
-          "2a01:111:f403:c967::a",
-          "2a01:111:f403:ca04::f",
-          "2a01:111:f403:ca21::c",
-          "2a01:111:f403:ca48::12",
-          "52.101.103.36",
-          "52.101.181.156",
-          "52.101.185.21",
-          "52.101.91.156"
+          "2a01:111:f403:c967::8",
+          "2a01:111:f403:ca04::9",
+          "2a01:111:f403:ca04::c",
+          "2a01:111:f403:ca48::e",
+          "52.101.209.153",
+          "52.101.68.15",
+          "52.101.73.120",
+          "52.101.91.159"
         ]
       }
     ],
@@ -176,68 +168,9 @@
     }
   },
   "dmarc": {
-    "record": "v=DMARC1; p=quarantine; sp=none; rua=mailto:seguridadtic@juntaex.es,mailto:rua.dmarc@ccn-cert.cni.es; rf=afrf; pct=100; ri=8640",
-    "valid": true,
-    "location": "juntaex.es",
-    "warnings": [
-      "ccn-cert.cni.es does not indicate that it accepts DMARC reports about juntaex.es - Authorization record not found: juntaex.es._report._dmarc.ccn-cert.cni.es IN TXT \"v=DMARC1\""
-    ],
-    "tags": {
-      "v": {
-        "value": "DMARC1",
-        "explicit": true
-      },
-      "p": {
-        "value": "quarantine",
-        "explicit": true
-      },
-      "sp": {
-        "value": "none",
-        "explicit": true
-      },
-      "rua": {
-        "value": [
-          {
-            "scheme": "mailto",
-            "address": "seguridadtic@juntaex.es",
-            "size_limit": null
-          },
-          {
-            "scheme": "mailto",
-            "address": "rua.dmarc@ccn-cert.cni.es",
-            "size_limit": null
-          }
-        ],
-        "explicit": true
-      },
-      "rf": {
-        "value": [
-          "afrf"
-        ],
-        "explicit": true
-      },
-      "pct": {
-        "value": 100,
-        "explicit": true
-      },
-      "ri": {
-        "value": 8640,
-        "explicit": true
-      },
-      "adkim": {
-        "value": "r",
-        "explicit": false
-      },
-      "aspf": {
-        "value": "r",
-        "explicit": false
-      },
-      "fo": {
-        "value": [
-          "0"
-        ],
-        "explicit": false
-      }
-    }
+    "record": null,
+    "valid": false,
+    "location": null,
+    "error": "All nameservers failed to answer the query _dmarc.juntaex.es. IN TXT: Server Do53:1.0.0.1@53 answered SERVFAIL"
   }
 }

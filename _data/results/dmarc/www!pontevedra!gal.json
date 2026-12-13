@@ -4,8 +4,8 @@
   "dnssec": false,
   "ns": {
     "hostnames": [
-      "dns2.cloudunificado.com",
-      "dns1.cloudunificado.com"
+      "dns1.cloudunificado.com",
+      "dns2.cloudunificado.com"
     ],
     "warnings": []
   },
@@ -13,6 +13,34 @@
     "hosts": [
       {
         "preference": 10,
+        "hostname": "mxa-00656c01.gslb.pphosted.com",
+        "addresses": [
+          "66.159.232.193"
+        ]
+      },
+      {
+        "preference": 10,
+        "hostname": "mxb-00656c01.gslb.pphosted.com",
+        "addresses": [
+          "66.159.232.193"
+        ]
+      },
+      {
+        "preference": 20,
+        "hostname": "mx07-00656c01.pphosted.com",
+        "addresses": [
+          "66.159.232.193"
+        ]
+      },
+      {
+        "preference": 20,
+        "hostname": "mx08-00656c01.pphosted.com",
+        "addresses": [
+          "143.55.148.219"
+        ]
+      },
+      {
+        "preference": 30,
         "hostname": "mx1-eu1.ppe-hosted.com",
         "addresses": [
           "185.132.181.16",
@@ -20,7 +48,7 @@
         ]
       },
       {
-        "preference": 20,
+        "preference": 30,
         "hostname": "mx2-eu1.ppe-hosted.com",
         "addresses": [
           "185.132.181.17",
@@ -31,9 +59,9 @@
     "warnings": []
   },
   "spf": {
-    "record": "v=spf1 ip4:91.209.104.0/24 ip4:185.132.180.0/22 ip4:185.183.28.0/22 include:spf.ipzmarketing.com include:spf.sendinblue.com include:mailcontrol.com -all",
+    "record": "v=spf1 ip4:91.209.104.0/24 ip4:185.132.180.0/22 ip4:185.183.28.0/22 include:spf.ipzmarketing.com include:spf.sendinblue.com include:mailcontrol.com include:spf-00656c01.pphosted.com -all",
     "valid": true,
-    "dns_lookups": 3,
+    "dns_lookups": 4,
     "warnings": [],
     "parsed": {
       "pass": [
@@ -186,6 +214,31 @@
             "redirect": null,
             "exp": null,
             "all": "softfail"
+          },
+          "warnings": []
+        },
+        {
+          "domain": "spf-00656c01.pphosted.com",
+          "record": "v=spf1 ip4:66.159.232.193 ip4:143.55.148.219",
+          "dns_lookups": 0,
+          "parsed": {
+            "pass": [
+              {
+                "value": "66.159.232.193",
+                "mechanism": "ip4"
+              },
+              {
+                "value": "143.55.148.219",
+                "mechanism": "ip4"
+              }
+            ],
+            "neutral": [],
+            "softfail": [],
+            "fail": [],
+            "include": [],
+            "redirect": null,
+            "exp": null,
+            "all": "neutral"
           },
           "warnings": []
         }

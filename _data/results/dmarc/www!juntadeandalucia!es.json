@@ -4,10 +4,10 @@
   "dnssec": false,
   "ns": {
     "hostnames": [
-      "ns3.juntadeandalucia.es",
       "ns4.juntadeandalucia.es",
+      "ns.juntadeandalucia.es",
       "ns1.juntadeandalucia.es",
-      "ns.juntadeandalucia.es"
+      "ns3.juntadeandalucia.es"
     ],
     "warnings": []
   },
@@ -26,7 +26,7 @@
     "warnings": []
   },
   "spf": {
-    "record": "v=spf1 include:spf.protection.outlook.com ip4:217.12.27.153 ip4:217.12.27.75 ip4:217.12.26.60 ip4:217.12.26.61 ip4:217.12.27.157 ip4:217.12.27.158 ip4:217.12.27.160 ip4:217.12.27.210 include:spf.juntadeandalucia.es include:spf.tmes.trendmicro.eu ip4:52.30.130.201 ip4:54.229.14.146 ip4:34.252.12.130 ip4:52.30.8.165 ip4:52.17.45.98 ip4:52.16.190.81 ip4:54.229.2.165 ip4:52.30.130.201 -all",
+    "record": "v=spf1 include:spf.protection.outlook.com ip4:217.12.27.153 ip4:217.12.23.4 ip4:217.12.27.75 ip4:217.12.26.60 ip4:217.12.26.61 ip4:217.12.27.157 ip4:217.12.27.158 ip4:217.12.27.160 ip4:217.12.27.210 include:spf.juntadeandalucia.es include:spf.tmes.trendmicro.eu ip4:52.30.130.201 ip4:54.229.14.146 ip4:34.252.12.130 ip4:52.30.8.165 ip4:52.17.45.98 ip4:52.16.190.81 ip4:54.229.2.165 ip4:52.30.130.201 -all",
     "valid": true,
     "dns_lookups": 3,
     "warnings": [],
@@ -34,6 +34,10 @@
       "pass": [
         {
           "value": "217.12.27.153",
+          "mechanism": "ip4"
+        },
+        {
+          "value": "217.12.23.4",
           "mechanism": "ip4"
         },
         {

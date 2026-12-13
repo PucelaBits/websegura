@@ -3,40 +3,62 @@
   "base_domain": "navarra.es",
   "dnssec": false,
   "ns": {
-    "hostnames": [],
-    "error": "The resolution lifetime expired after 3.100 seconds: Server Do53:1.0.0.1@53 answered The DNS operation timed out."
+    "hostnames": [
+      "dns1.navarra.es",
+      "dns1.nasertic.es",
+      "dns2.navarra.es"
+    ],
+    "warnings": []
   },
   "mx": {
     "hosts": [
       {
         "preference": 10,
         "hostname": "smtp2.navarra.es",
-        "addresses": []
+        "addresses": [
+          "176.12.85.138"
+        ]
       },
       {
         "preference": 10,
         "hostname": "smtp3.navarra.es",
-        "addresses": []
+        "addresses": [
+          "176.12.85.139"
+        ]
       }
     ],
-    "warnings": [
-      "The resolution lifetime expired after 3.100 seconds: Server Do53:1.0.0.1@53 answered The DNS operation timed out.",
-      "The resolution lifetime expired after 3.100 seconds: Server Do53:1.0.0.1@53 answered The DNS operation timed out."
-    ]
+    "warnings": []
   },
   "spf": {
-    "record": null,
-    "valid": false,
-    "error": "The resolution lifetime expired after 3.100 seconds: Server Do53:1.0.0.1@53 answered The DNS operation timed out."
+    "record": "v=spf1 mx -all",
+    "valid": true,
+    "dns_lookups": 1,
+    "warnings": [],
+    "parsed": {
+      "pass": [
+        {
+          "value": "smtp2.navarra.es",
+          "mechanism": "mx"
+        },
+        {
+          "value": "smtp3.navarra.es",
+          "mechanism": "mx"
+        }
+      ],
+      "neutral": [],
+      "softfail": [],
+      "fail": [],
+      "include": [],
+      "redirect": null,
+      "exp": null,
+      "all": "fail"
+    }
   },
   "dmarc": {
     "record": "v=DMARC1;p=none;fo=1;rua=mailto:rua@navarra.es;ruf=mailto:ruf@navarra.es",
     "valid": true,
     "location": "navarra.es",
-    "warnings": [
-      "Failed to retrieve MX records for the domain of rua email address rua@navarra.es - The resolution lifetime expired after 3.100 seconds: Server Do53:1.0.0.1@53 answered The DNS operation timed out.",
-      "Failed to retrieve MX records for the domain of ruf email address ruf@navarra.es - The resolution lifetime expired after 3.100 seconds: Server Do53:1.0.0.1@53 answered The DNS operation timed out."
-    ],
+    "warnings": [],
     "tags": {
       "v": {
         "value": "DMARC1",
@@ -53,11 +75,23 @@
         "explicit": true
       },
       "rua": {
-        "value": "mailto:rua@navarra.es",
+        "value": [
+          {
+            "scheme": "mailto",
+            "address": "rua@navarra.es",
+            "size_limit": null
+          }
+        ],
         "explicit": true
       },
       "ruf": {
-        "value": "mailto:ruf@navarra.es",
+        "value": [
+          {
+            "scheme": "mailto",
+            "address": "ruf@navarra.es",
+            "size_limit": null
+          }
+        ],
         "explicit": true
       },
       "adkim": {
