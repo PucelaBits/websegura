@@ -1,26 +1,27 @@
 {
-  "id": 140452840,
+  "id": 140638051,
   "algorithm_version": 6,
-  "scanned_at": "2026-12-13T17:23:52.553Z",
+  "scanned_at": "2026-12-14T18:59:25.351Z",
   "error": null,
-  "grade": "F",
+  "grade": "B-",
   "response_headers": {
-    "date": "Sun, 13 Dec 2026 17:23:54 GMT",
+    "date": "Mon, 14 Dec 2026 18:59:27 GMT",
     "pragma": "no-cache",
     "server": "Apache",
     "expires": "Thu, 01 Jan 1970 00:00:00 GMT",
     "connection": "close",
-    "set-cookie": "JSESSIONID=6F9456DBF6696E00E46E1FEC3465A85F.webgoib_1; Path=/webgoib; HttpOnly,COOKIE_SUPPORT=true; Max-Age=31536000; Expires=Mon, 13 Dec 2027 17:23:54 GMT; Path=/webgoib; HttpOnly,GUEST_LANGUAGE_ID=ca_ES; Max-Age=31536000; Expires=Mon, 13 Dec 2027 17:23:54 GMT; Path=/webgoib; HttpOnly",
+    "set-cookie": "JSESSIONID=C28B6228B1AE5A7301081C2B1ADB9474.webgoib_1; Path=/webgoib; HttpOnly,COOKIE_SUPPORT=true; Max-Age=31536000; Expires=Tue, 14 Dec 2027 18:59:27 GMT; Path=/webgoib; HttpOnly,GUEST_LANGUAGE_ID=ca_ES; Max-Age=31536000; Expires=Tue, 14 Dec 2027 18:59:27 GMT; Path=/webgoib; HttpOnly",
     "content-type": "text/html;charset=UTF-8",
     "cache-control": "private, no-cache, no-store, must-revalidate",
     "liferay-portal": "Liferay Digital Experience Platform",
     "x-frame-options": "SAMEORIGIN",
     "transfer-encoding": "chunked",
-    "x-content-type-options": "nosniff"
+    "x-content-type-options": "nosniff",
+    "strict-transport-security": "max-age=63072000; includeSubDomains"
   },
-  "score": 15,
+  "score": 65,
   "status_code": 200,
-  "tests_failed": 3,
-  "tests_passed": 9,
+  "tests_failed": 2,
+  "tests_passed": 10,
   "tests_quantity": 12
 }
