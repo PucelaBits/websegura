@@ -4,9 +4,9 @@
   "dnssec": false,
   "ns": {
     "hostnames": [
-      "dns2.cloudunificado.com",
+      "dns1.cloudunificado.com",
       "dns.asturias.es",
-      "dns1.cloudunificado.com"
+      "dns2.cloudunificado.com"
     ],
     "warnings": []
   },
@@ -26,11 +26,13 @@
     "record": "v=spf1 +a +mx +a:dns5.emarketers.com -all",
     "valid": true,
     "dns_lookups": 3,
-    "warnings": [
-      "The resolution lifetime expired after 3.100 seconds: Server Do53:1.0.0.1@53 answered The DNS operation timed out."
-    ],
+    "warnings": [],
     "parsed": {
       "pass": [
+        {
+          "value": "88.151.16.192",
+          "mechanism": "a"
+        },
         {
           "value": "mail.turismoasturias.es",
           "mechanism": "mx"

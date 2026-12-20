@@ -4,8 +4,8 @@
   "dnssec": false,
   "ns": {
     "hostnames": [
-      "sdns2.ovh.net",
-      "ns3053579.ip-137-74-93.eu"
+      "ns3053579.ip-137-74-93.eu",
+      "sdns2.ovh.net"
     ],
     "warnings": []
   },
@@ -23,14 +23,12 @@
       {
         "preference": 20,
         "hostname": "d333539.b.ess.de.barracudanetworks.com",
-        "addresses": [
-          "18.185.115.250",
-          "18.185.115.251",
-          "18.185.115.252"
-        ]
+        "addresses": []
       }
     ],
-    "warnings": []
+    "warnings": [
+      "The resolution lifetime expired after 3.100 seconds: Server Do53:1.0.0.1@53 answered The DNS operation timed out."
+    ]
   },
   "spf": {
     "record": "v=spf1 ip4:195.77.81.170 ip4:195.77.81.171 ip4:195.77.81.172 include:spf.protection.outlook.com include:spf.EU.exclaimer.net include:spf.ess.de.barracudanetworks.com -all",

@@ -4,11 +4,11 @@
   "dnssec": false,
   "ns": {
     "hostnames": [
-      "matagalls.lacuinadel.cat",
-      "dns53.cloudns.net",
+      "dns52.cloudns.net",
       "dns54.cloudns.net",
+      "dns53.cloudns.net",
       "dns51.cloudns.net",
-      "dns52.cloudns.net"
+      "matagalls.lacuinadel.cat"
     ],
     "warnings": []
   },
@@ -18,23 +18,23 @@
         "preference": 0,
         "hostname": "domini-barcelona.mail.protection.outlook.com",
         "addresses": [
-          "2a01:111:f403:c967::8",
-          "2a01:111:f403:c967::a",
-          "2a01:111:f403:c967::c",
-          "2a01:111:f403:ca04::b",
-          "52.101.181.156",
+          "2a01:111:f403:ca09::a",
+          "2a01:111:f403:ca21::10",
+          "2a01:111:f403:ca21::a",
+          "2a01:111:f403:ca21::c",
           "52.101.185.114",
-          "52.101.185.24",
-          "52.101.73.126"
+          "52.101.68.27",
+          "52.101.73.126",
+          "52.101.91.156"
         ]
       }
     ],
     "warnings": []
   },
   "spf": {
-    "record": "v=spf1 include:spf.protection.outlook.com include:144410672.spf04.hubspotemail.net include:spf.zoho.eu include:eu.transmail.net ~all",
+    "record": "v=spf1 include:spf.protection.outlook.com include:144410672.spf04.hubspotemail.net include:eu.transmail.net ~all",
     "valid": true,
-    "dns_lookups": 4,
+    "dns_lookups": 3,
     "warnings": [],
     "parsed": {
       "pass": [],
@@ -193,67 +193,6 @@
             "redirect": null,
             "exp": null,
             "all": "fail"
-          },
-          "warnings": []
-        },
-        {
-          "domain": "spf.zoho.eu",
-          "record": "v=spf1 ip4:185.20.209.0/24 ip4:31.186.226.0/24 ip4:31.186.243.0/24 ip4:89.36.170.0/24 ip4:185.20.211.0/24 ip4:185.172.199.0/24 ip4:91.135.68.104/29 ip4:185.230.214.0/23 ip4:136.143.168.0/22 ip4:34.241.242.183/32 ip4:185.230.212.0/24 ~all",
-          "dns_lookups": 0,
-          "parsed": {
-            "pass": [
-              {
-                "value": "185.20.209.0/24",
-                "mechanism": "ip4"
-              },
-              {
-                "value": "31.186.226.0/24",
-                "mechanism": "ip4"
-              },
-              {
-                "value": "31.186.243.0/24",
-                "mechanism": "ip4"
-              },
-              {
-                "value": "89.36.170.0/24",
-                "mechanism": "ip4"
-              },
-              {
-                "value": "185.20.211.0/24",
-                "mechanism": "ip4"
-              },
-              {
-                "value": "185.172.199.0/24",
-                "mechanism": "ip4"
-              },
-              {
-                "value": "91.135.68.104/29",
-                "mechanism": "ip4"
-              },
-              {
-                "value": "185.230.214.0/23",
-                "mechanism": "ip4"
-              },
-              {
-                "value": "136.143.168.0/22",
-                "mechanism": "ip4"
-              },
-              {
-                "value": "34.241.242.183/32",
-                "mechanism": "ip4"
-              },
-              {
-                "value": "185.230.212.0/24",
-                "mechanism": "ip4"
-              }
-            ],
-            "neutral": [],
-            "softfail": [],
-            "fail": [],
-            "include": [],
-            "redirect": null,
-            "exp": null,
-            "all": "softfail"
           },
           "warnings": []
         },

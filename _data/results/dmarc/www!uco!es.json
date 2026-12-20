@@ -4,13 +4,13 @@
   "dnssec": false,
   "ns": {
     "hostnames": [
-      "dns1.uco.es",
-      "dns2.uco.es",
-      "druuna.uco.es",
+      "chico.rediris.es",
       "dns1.cica.es",
+      "dns2.uco.es",
       "dns2.cica.es",
-      "sun.rediris.es",
-      "chico.rediris.es"
+      "dns1.uco.es",
+      "druuna.uco.es",
+      "sun.rediris.es"
     ],
     "warnings": []
   },
@@ -19,19 +19,18 @@
       {
         "preference": 5,
         "hostname": "mx03.puc.rediris.es",
-        "addresses": [
-          "143.55.146.78"
-        ]
+        "addresses": []
       },
       {
         "preference": 5,
         "hostname": "mx04.puc.rediris.es",
-        "addresses": [
-          "143.55.148.243"
-        ]
+        "addresses": []
       }
     ],
-    "warnings": []
+    "warnings": [
+      "All nameservers failed to answer the query mx03.puc.rediris.es. IN A: Server Do53:1.0.0.1@53 answered SERVFAIL",
+      "All nameservers failed to answer the query mx04.puc.rediris.es. IN A: Server Do53:1.0.0.1@53 answered SERVFAIL"
+    ]
   },
   "spf": {
     "record": "v=spf1 a:smtpout.uco.es a:leercorreo.uco.es a:mandarcorreo.uco.es a:sicsis02.uco.es ~all",

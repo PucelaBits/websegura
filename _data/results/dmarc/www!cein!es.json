@@ -4,9 +4,9 @@
   "dnssec": false,
   "ns": {
     "hostnames": [
-      "dns2.navarra.es",
       "dns1.nasertic.es",
-      "dns1.navarra.es"
+      "dns1.navarra.es",
+      "dns2.navarra.es"
     ],
     "warnings": []
   },
@@ -30,9 +30,9 @@
     "warnings": []
   },
   "spf": {
-    "record": "v=spf1 mx -all",
+    "record": "v=spf1 mx include:spf-00b08a01.pphosted.com -all",
     "valid": true,
-    "dns_lookups": 1,
+    "dns_lookups": 2,
     "warnings": [],
     "parsed": {
       "pass": [
@@ -48,7 +48,33 @@
       "neutral": [],
       "softfail": [],
       "fail": [],
-      "include": [],
+      "include": [
+        {
+          "domain": "spf-00b08a01.pphosted.com",
+          "record": "v=spf1 ip4:208.56.4.160 ip4:208.56.5.8",
+          "dns_lookups": 0,
+          "parsed": {
+            "pass": [
+              {
+                "value": "208.56.4.160",
+                "mechanism": "ip4"
+              },
+              {
+                "value": "208.56.5.8",
+                "mechanism": "ip4"
+              }
+            ],
+            "neutral": [],
+            "softfail": [],
+            "fail": [],
+            "include": [],
+            "redirect": null,
+            "exp": null,
+            "all": "neutral"
+          },
+          "warnings": []
+        }
+      ],
       "redirect": null,
       "exp": null,
       "all": "fail"

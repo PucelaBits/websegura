@@ -4,98 +4,21 @@
   "dnssec": false,
   "ns": {
     "hostnames": [
-      "dpmdns02.ns-cloud4b.com",
       "dpmdns03.ns-cloud4b.net",
+      "dpmdns02.ns-cloud4b.com",
       "dpmdns01.ns-cloud4b.org"
     ],
     "warnings": []
   },
   "mx": {
-    "hosts": [
-      {
-        "preference": 10,
-        "hostname": "mxa-00870b02.gslb.pphosted.com",
-        "addresses": [
-          "66.159.235.119"
-        ]
-      },
-      {
-        "preference": 20,
-        "hostname": "mxb-00870b02.gslb.pphosted.com",
-        "addresses": [
-          "66.159.235.119"
-        ]
-      }
-    ],
-    "warnings": []
+    "hosts": [],
+    "error": "The resolution lifetime expired after 3.100 seconds: Server Do53:1.0.0.1@53 answered The DNS operation timed out."
   },
   "spf": {
     "record": "v=spf1 include:spf2.malaga.es -all",
-    "valid": true,
-    "dns_lookups": 2,
+    "valid": false,
     "warnings": [],
-    "parsed": {
-      "pass": [],
-      "neutral": [],
-      "softfail": [],
-      "fail": [],
-      "include": [
-        {
-          "domain": "spf2.malaga.es",
-          "record": "v=spf1 ip4:185.76.214.20 ip4:185.76.214.21 include:spf-00870b02.pphosted.com ~all",
-          "dns_lookups": 1,
-          "parsed": {
-            "pass": [
-              {
-                "value": "185.76.214.20",
-                "mechanism": "ip4"
-              },
-              {
-                "value": "185.76.214.21",
-                "mechanism": "ip4"
-              }
-            ],
-            "neutral": [],
-            "softfail": [],
-            "fail": [],
-            "include": [
-              {
-                "domain": "spf-00870b02.pphosted.com",
-                "record": "v=spf1 ip4:66.159.235.119 ip4:143.55.150.246",
-                "dns_lookups": 0,
-                "parsed": {
-                  "pass": [
-                    {
-                      "value": "66.159.235.119",
-                      "mechanism": "ip4"
-                    },
-                    {
-                      "value": "143.55.150.246",
-                      "mechanism": "ip4"
-                    }
-                  ],
-                  "neutral": [],
-                  "softfail": [],
-                  "fail": [],
-                  "include": [],
-                  "redirect": null,
-                  "exp": null,
-                  "all": "neutral"
-                },
-                "warnings": []
-              }
-            ],
-            "redirect": null,
-            "exp": null,
-            "all": "softfail"
-          },
-          "warnings": []
-        }
-      ],
-      "redirect": null,
-      "exp": null,
-      "all": "fail"
-    }
+    "error": "The resolution lifetime expired after 3.100 seconds: Server Do53:1.0.0.1@53 answered The DNS operation timed out."
   },
   "dmarc": {
     "record": "v=DMARC1; p=quarantine; rua=mailto:dmarc_rua@emaildefense.proofpoint.com,mailto:dmarc@hispasec.com; ruf=mailto:dmarc_ruf@emaildefense.proofpoint.com,mailto:dmarc@hispasec.com; sp=quarantine",

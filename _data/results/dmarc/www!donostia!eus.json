@@ -3,114 +3,22 @@
   "base_domain": "donostia.eus",
   "dnssec": false,
   "ns": {
-    "hostnames": [
-      "ns4.dinahosting.com",
-      "ns3.dinahosting.com",
-      "ns.dinahosting.com",
-      "ns2.dinahosting.com"
-    ],
-    "warnings": []
+    "hostnames": [],
+    "error": "The resolution lifetime expired after 3.100 seconds: Server Do53:1.0.0.1@53 answered The DNS operation timed out."
   },
   "mx": {
-    "hosts": [
-      {
-        "preference": 10,
-        "hostname": "mail.donostia.eus",
-        "addresses": [
-          "82.130.212.7"
-        ]
-      },
-      {
-        "preference": 20,
-        "hostname": "mail2.donostia.eus",
-        "addresses": [
-          "82.130.212.18"
-        ]
-      }
-    ],
-    "warnings": []
+    "hosts": [],
+    "error": "The resolution lifetime expired after 3.100 seconds: Server Do53:1.0.0.1@53 answered The DNS operation timed out."
   },
   "spf": {
-    "record": "v=spf1 mx ip4:82.130.212.3 ip4:82.130.212.9 -all",
-    "valid": true,
-    "dns_lookups": 1,
-    "warnings": [],
-    "parsed": {
-      "pass": [
-        {
-          "value": "mail.donostia.eus",
-          "mechanism": "mx"
-        },
-        {
-          "value": "mail2.donostia.eus",
-          "mechanism": "mx"
-        },
-        {
-          "value": "82.130.212.3",
-          "mechanism": "ip4"
-        },
-        {
-          "value": "82.130.212.9",
-          "mechanism": "ip4"
-        }
-      ],
-      "neutral": [],
-      "softfail": [],
-      "fail": [],
-      "include": [],
-      "redirect": null,
-      "exp": null,
-      "all": "fail"
-    }
+    "record": null,
+    "valid": false,
+    "error": "The resolution lifetime expired after 3.100 seconds: Server Do53:1.0.0.1@53 answered The DNS operation timed out."
   },
   "dmarc": {
-    "record": "v=DMARC1; p=quarantine; sp=quarantine;",
-    "valid": true,
-    "location": "donostia.eus",
-    "warnings": [
-      "rua tag (destination for aggregate reports) not found"
-    ],
-    "tags": {
-      "v": {
-        "value": "DMARC1",
-        "explicit": true
-      },
-      "p": {
-        "value": "quarantine",
-        "explicit": true
-      },
-      "sp": {
-        "value": "quarantine",
-        "explicit": true
-      },
-      "adkim": {
-        "value": "r",
-        "explicit": false
-      },
-      "aspf": {
-        "value": "r",
-        "explicit": false
-      },
-      "fo": {
-        "value": [
-          "0"
-        ],
-        "explicit": false
-      },
-      "pct": {
-        "value": 100,
-        "explicit": false
-      },
-      "rf": {
-        "value": [
-          "afrf"
-        ],
-        "explicit": false
-      },
-      "ri": {
-        "value": 86400,
-        "explicit": false
-      }
-    }
+    "record": null,
+    "valid": false,
+    "location": null,
+    "error": "The resolution lifetime expired after 3.100 seconds: Server Do53:1.0.0.1@53 answered The DNS operation timed out."
   }
 }

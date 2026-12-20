@@ -12,23 +12,8 @@
     "warnings": []
   },
   "mx": {
-    "hosts": [
-      {
-        "preference": 10,
-        "hostname": "feriavalencia-com.mail.protection.outlook.com",
-        "addresses": [
-          "2a01:111:f403:ca04::9",
-          "2a01:111:f403:ca38::a",
-          "2a01:111:f403:ca48::12",
-          "2a01:111:f403:ca48::8",
-          "52.101.185.21",
-          "52.101.68.29",
-          "52.101.68.39",
-          "52.101.73.153"
-        ]
-      }
-    ],
-    "warnings": []
+    "hosts": [],
+    "error": "The resolution lifetime expired after 3.100 seconds: Server Do53:1.0.0.1@53 answered The DNS operation timed out."
   },
   "spf": {
     "record": "v=spf1 ip4:90.167.1.209 ip4:90.167.1.210 ip4:90.167.1.231 ip4:90.167.1.208  ip4:90.167.1.232 ip4:82.223.97.155 include:spf.protection.outlook.com -all",

@@ -4,9 +4,9 @@
   "dnssec": false,
   "ns": {
     "hostnames": [
+      "dns1.lobocom.es",
       "dns3.lobocom.es",
-      "dns2.lobocom.es",
-      "dns1.lobocom.es"
+      "dns2.lobocom.es"
     ],
     "warnings": []
   },
@@ -57,6 +57,6 @@
     "record": null,
     "valid": false,
     "location": null,
-    "error": "A DMARC record does not exist for this domain or its base domain"
+    "error": "The resolution lifetime expired after 3.100 seconds: Server Do53:1.0.0.1@53 answered The DNS operation timed out."
   }
 }

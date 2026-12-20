@@ -4,43 +4,14 @@
   "dnssec": false,
   "ns": {
     "hostnames": [
-      "dns2.serv513734.servidoresdns.net",
-      "dns1.serv513734.servidoresdns.net"
+      "dns1.serv513734.servidoresdns.net",
+      "dns2.serv513734.servidoresdns.net"
     ],
     "warnings": []
   },
   "mx": {
-    "hosts": [
-      {
-        "preference": 1,
-        "hostname": "mcp-es.mail.protection.outlook.com",
-        "addresses": [
-          "2a01:111:f403:c967::a",
-          "2a01:111:f403:ca04::10",
-          "2a01:111:f403:ca48::10",
-          "2a01:111:f403:ca48::a",
-          "52.101.103.137",
-          "52.101.209.31",
-          "52.101.68.15",
-          "52.101.68.29"
-        ]
-      },
-      {
-        "preference": 90,
-        "hostname": "mail.mcp.es",
-        "addresses": [
-          "195.76.209.199"
-        ]
-      },
-      {
-        "preference": 100,
-        "hostname": "pruebamx.mcp.es",
-        "addresses": []
-      }
-    ],
-    "warnings": [
-      "The domain pruebamx.mcp.es does not exist"
-    ]
+    "hosts": [],
+    "error": "The resolution lifetime expired after 3.100 seconds: Server Do53:1.0.0.1@53 answered The DNS operation timed out."
   },
   "spf": {
     "record": "v=spf1 a mx include:spf.protection.outlook.com include:spf.acumbamail.com a:smtp.mcp.es a:mail.mcp.es include:mail.zendesk.com ip4:195.76.209.196 ip4:31.47.76.171 -all",

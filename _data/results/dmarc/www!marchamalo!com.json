@@ -4,8 +4,8 @@
   "dnssec": false,
   "ns": {
     "hostnames": [
-      "ns1.plug-in.es",
-      "ns2.plug-in.es"
+      "ns2.plug-in.es",
+      "ns1.plug-in.es"
     ],
     "warnings": []
   },
@@ -14,159 +14,46 @@
       {
         "preference": 1,
         "hostname": "aspmx.l.google.com",
-        "addresses": [
-          "142.251.167.26",
-          "2607:f8b0:4004:c1d::1a"
-        ]
+        "addresses": []
       },
       {
         "preference": 5,
         "hostname": "alt1.aspmx.l.google.com",
-        "addresses": [
-          "192.178.234.26",
-          "2800:3f0:4003:c14::1b"
-        ]
+        "addresses": []
       },
       {
         "preference": 5,
         "hostname": "alt2.aspmx.l.google.com",
-        "addresses": [
-          "172.253.116.26",
-          "2a00:1450:400b:c02::1a"
-        ]
+        "addresses": []
       },
       {
         "preference": 10,
         "hostname": "alt3.aspmx.l.google.com",
-        "addresses": [
-          "192.178.223.26",
-          "2a00:1450:4009:c0f::1a"
-        ]
+        "addresses": []
       },
       {
         "preference": 10,
         "hostname": "alt4.aspmx.l.google.com",
-        "addresses": [
-          "172.253.157.26",
-          "2a00:1450:400c:c23::1a"
-        ]
+        "addresses": []
       }
     ],
     "warnings": [
-      "2800:3f0:4003:c14::1b does not have any reverse DNS (PTR) records"
+      "The resolution lifetime expired after 3.100 seconds: Server Do53:1.0.0.1@53 answered The DNS operation timed out.",
+      "The resolution lifetime expired after 3.100 seconds: Server Do53:1.0.0.1@53 answered The DNS operation timed out.",
+      "The resolution lifetime expired after 3.100 seconds: Server Do53:1.0.0.1@53 answered The DNS operation timed out.",
+      "The resolution lifetime expired after 3.100 seconds: Server Do53:1.0.0.1@53 answered The DNS operation timed out.",
+      "The resolution lifetime expired after 3.100 seconds: Server Do53:1.0.0.1@53 answered The DNS operation timed out."
     ]
   },
   "spf": {
-    "record": "v=spf1 a mx ip4:185.161.98.40 ip6:fe80:0:0:0:250:56ff:fea4:c907 include:_spf.google.com ~all",
-    "valid": true,
-    "dns_lookups": 3,
-    "warnings": [],
-    "parsed": {
-      "pass": [
-        {
-          "value": "185.161.98.40",
-          "mechanism": "a"
-        },
-        {
-          "value": "aspmx.l.google.com",
-          "mechanism": "mx"
-        },
-        {
-          "value": "alt1.aspmx.l.google.com",
-          "mechanism": "mx"
-        },
-        {
-          "value": "alt2.aspmx.l.google.com",
-          "mechanism": "mx"
-        },
-        {
-          "value": "alt3.aspmx.l.google.com",
-          "mechanism": "mx"
-        },
-        {
-          "value": "alt4.aspmx.l.google.com",
-          "mechanism": "mx"
-        },
-        {
-          "value": "185.161.98.40",
-          "mechanism": "ip4"
-        },
-        {
-          "value": "fe80:0:0:0:250:56ff:fea4:c907",
-          "mechanism": "ip6"
-        }
-      ],
-      "neutral": [],
-      "softfail": [],
-      "fail": [],
-      "include": [
-        {
-          "domain": "_spf.google.com",
-          "record": "v=spf1 ip4:74.125.0.0/16 ip4:192.178.47.0/24 ip4:192.179.92.0/22 ip4:209.85.128.0/17 ip6:2001:4860:4864::/56 ip6:2404:6800:4864::/56 ip6:2607:f8b0:4864::/56 ip6:2800:3f0:4864::/56 ip6:2a00:1450:4864::/56 ip6:2c0f:fb50:4864::/56 ~all",
-          "dns_lookups": 0,
-          "parsed": {
-            "pass": [
-              {
-                "value": "74.125.0.0/16",
-                "mechanism": "ip4"
-              },
-              {
-                "value": "192.178.47.0/24",
-                "mechanism": "ip4"
-              },
-              {
-                "value": "192.179.92.0/22",
-                "mechanism": "ip4"
-              },
-              {
-                "value": "209.85.128.0/17",
-                "mechanism": "ip4"
-              },
-              {
-                "value": "2001:4860:4864::/56",
-                "mechanism": "ip6"
-              },
-              {
-                "value": "2404:6800:4864::/56",
-                "mechanism": "ip6"
-              },
-              {
-                "value": "2607:f8b0:4864::/56",
-                "mechanism": "ip6"
-              },
-              {
-                "value": "2800:3f0:4864::/56",
-                "mechanism": "ip6"
-              },
-              {
-                "value": "2a00:1450:4864::/56",
-                "mechanism": "ip6"
-              },
-              {
-                "value": "2c0f:fb50:4864::/56",
-                "mechanism": "ip6"
-              }
-            ],
-            "neutral": [],
-            "softfail": [],
-            "fail": [],
-            "include": [],
-            "redirect": null,
-            "exp": null,
-            "all": "softfail"
-          },
-          "warnings": []
-        }
-      ],
-      "redirect": null,
-      "exp": null,
-      "all": "softfail"
-    }
+    "record": null,
+    "valid": false,
+    "error": "The resolution lifetime expired after 3.100 seconds: Server Do53:1.0.0.1@53 answered The DNS operation timed out."
   },
   "dmarc": {
     "record": null,
     "valid": false,
     "location": null,
-    "error": "A DMARC record does not exist for this domain or its base domain"
+    "error": "The resolution lifetime expired after 3.100 seconds: Server Do53:1.0.0.1@53 answered The DNS operation timed out."
   }
 }
