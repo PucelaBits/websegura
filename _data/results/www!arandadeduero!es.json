@@ -1,23 +1,26 @@
 {
-  "id": 141670533,
+  "id": 141866813,
   "algorithm_version": 6,
-  "scanned_at": "2026-12-20T09:19:01.516Z",
+  "scanned_at": "2026-12-21T10:28:11.059Z",
   "error": null,
   "grade": "C",
   "response_headers": {
-    "date": "Sun, 20 Dec 2026 09:19:01 GMT",
+    "date": "Mon, 21 Dec 2026 10:28:11 GMT",
     "link": "<https://www.arandadeduero.es/wp-json/>; rel=\"https://api.w.org/\", <https://www.arandadeduero.es/wp-json/wp/v2/pages/2>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://www.arandadeduero.es/>; rel=shortlink",
-    "vary": "accept,content-type,Accept-Encoding",
+    "vary": "accept,content-type,accept-encoding,cookie",
     "server": "Apache/2.4.69 (Debian)",
     "connection": "close",
     "content-type": "text/html; charset=UTF-8",
-    "x-powered-by": "PHP/8.3.36",
-    "content-length": "35127",
-    "strict-transport-security": "max-age=31536000; includeSubDomains; preload"
+    "content-length": "35060",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "permissions-policy": "camera=(), microphone=(), geolocation=()",
+    "x-content-type-options": "nosniff",
+    "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://stats.wp.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com https://pixel.wp.com; font-src 'self' data:; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src https://calendar.google.com https://www.youtube.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; report-uri https://www.arandadeduero.es/wp-json/aranda-de-duero/v1/csp"
   },
-  "score": 50,
+  "score": 55,
   "status_code": 200,
-  "tests_failed": 3,
-  "tests_passed": 9,
+  "tests_failed": 2,
+  "tests_passed": 10,
   "tests_quantity": 12
 }
