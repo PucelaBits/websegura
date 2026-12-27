@@ -4,10 +4,10 @@
   "dnssec": false,
   "ns": {
     "hostnames": [
-      "sun.rediris.es",
       "olmo.csic.es",
       "chico.rediris.es",
-      "sabina.cti.csic.es"
+      "sabina.cti.csic.es",
+      "sun.rediris.es"
     ],
     "warnings": []
   },
@@ -22,7 +22,11 @@
       }
     ],
     "warnings": [
-      "The reverse DNS of 161.111.10.17 is smtpin.csic.es, but the A/AAAA DNS records for smtpin.csic.es do not resolve to 161.111.10.17"
+      "The reverse DNS of 161.111.10.17 is listas.csic.es, but the A/AAAA DNS records for listas.csic.es do not resolve to 161.111.10.17",
+      "The reverse DNS of 161.111.10.17 is smtpin.csic.es, but the A/AAAA DNS records for smtpin.csic.es do not resolve to 161.111.10.17",
+      "The reverse DNS of 161.111.10.17 is maillog.csic.es, but the A/AAAA DNS records for maillog.csic.es do not resolve to 161.111.10.17",
+      "The reverse DNS of 161.111.10.17 is calendario.csic.es, but the A/AAAA DNS records for calendario.csic.es do not resolve to 161.111.10.17",
+      "The reverse DNS of 161.111.10.17 is cuarentena.sgai.csic.es, but the A/AAAA DNS records for cuarentena.sgai.csic.es do not resolve to 161.111.10.17"
     ]
   },
   "spf": {

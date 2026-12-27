@@ -4,15 +4,56 @@
   "dnssec": false,
   "ns": {
     "hostnames": [
+      "dns03.ono.com",
       "dns01.ono.com",
-      "dns02.ono.com",
-      "dns03.ono.com"
+      "dns02.ono.com"
     ],
     "warnings": []
   },
   "mx": {
-    "hosts": [],
-    "error": "The resolution lifetime expired after 3.100 seconds: Server Do53:1.0.0.1@53 answered The DNS operation timed out."
+    "hosts": [
+      {
+        "preference": 1,
+        "hostname": "aspmx.l.google.com",
+        "addresses": [
+          "142.250.114.26",
+          "2607:f8b0:4023:1004::1b"
+        ]
+      },
+      {
+        "preference": 5,
+        "hostname": "alt1.aspmx.l.google.com",
+        "addresses": [
+          "142.251.96.26",
+          "2607:f8b0:4003:c4a::1a"
+        ]
+      },
+      {
+        "preference": 5,
+        "hostname": "alt2.aspmx.l.google.com",
+        "addresses": [
+          "192.178.233.27",
+          "2607:f8b0:4023:3805::1a"
+        ]
+      },
+      {
+        "preference": 10,
+        "hostname": "aspmx2.googlemail.com",
+        "addresses": [
+          "142.251.96.27",
+          "2607:f8b0:4003:c4a::1a"
+        ]
+      },
+      {
+        "preference": 10,
+        "hostname": "aspmx3.googlemail.com",
+        "addresses": [
+          "192.178.233.26",
+          "2607:f8b0:4023:3805::1b"
+        ]
+      }
+    ],
+    "warnings": []
   },
   "spf": {
     "record": "v=spf1 ip4:213.232.232.105 ip4:213.232.232.106 ip4:213.232.232.104 ip4:82.223.66.21 include:_spf.google.com ~all",

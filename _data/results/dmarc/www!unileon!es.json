@@ -4,10 +4,10 @@
   "dnssec": false,
   "ns": {
     "hostnames": [
-      "ns2.unileon.es",
+      "sun.rediris.es",
       "chico.rediris.es",
       "ns1.unileon.es",
-      "sun.rediris.es"
+      "ns2.unileon.es"
     ],
     "warnings": []
   },
@@ -17,40 +17,40 @@
         "preference": 1,
         "hostname": "aspmx.l.google.com",
         "addresses": [
-          "2607:f8b0:4001:c81::1a",
-          "74.125.132.27"
+          "142.250.138.26",
+          "2607:f8b0:4023:1015::1b"
         ]
       },
       {
         "preference": 5,
         "hostname": "alt1.aspmx.l.google.com",
         "addresses": [
-          "192.178.233.27",
-          "2607:f8b0:4023:3805::1a"
+          "142.251.96.26",
+          "2607:f8b0:4003:c4a::1a"
         ]
       },
       {
         "preference": 5,
         "hostname": "alt2.aspmx.l.google.com",
         "addresses": [
-          "192.179.25.27",
-          "2607:f8b0:4023:3c03::1b"
+          "192.178.233.26",
+          "2607:f8b0:4023:3805::1b"
         ]
       },
       {
         "preference": 10,
         "hostname": "aspmx2.googlemail.com",
         "addresses": [
-          "192.178.233.27",
-          "2607:f8b0:4023:3805::1a"
+          "142.251.96.27",
+          "2607:f8b0:4003:c4a::1b"
         ]
       },
       {
         "preference": 10,
         "hostname": "aspmx3.googlemail.com",
         "addresses": [
-          "192.179.25.27",
-          "2607:f8b0:4023:3c03::1a"
+          "192.178.233.26",
+          "2607:f8b0:4023:3805::1b"
         ]
       }
     ],

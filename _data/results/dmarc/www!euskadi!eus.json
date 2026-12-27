@@ -4,8 +4,8 @@
   "dnssec": false,
   "ns": {
     "hostnames": [
-      "ns2.itbatera.euskadi.eus",
-      "ns1.itbatera.euskadi.eus"
+      "ns1.itbatera.euskadi.eus",
+      "ns2.itbatera.euskadi.eus"
     ],
     "warnings": []
   },
@@ -22,7 +22,7 @@
         "preference": 10,
         "hostname": "mxb-00a30b02.gslb.pphosted.com",
         "addresses": [
-          "208.56.4.59"
+          "66.159.243.113"
         ]
       }
     ],
@@ -344,7 +344,7 @@
     }
   },
   "dmarc": {
-    "record": "v=DMARC1; p=none; fo=1; rua=mailto:rua@ejie.eus; ruf=mailto:ruf@ejie.eus",
+    "record": "v=DMARC1;p=none;fo=1;rua=mailto:dmarc_rua@emaildefense.proofpoint.com,mailto:rua@ejie.eus;ruf=mailto:dmarc_ruf@emaildefense.proofpoint.com,mailto:ruf@ejie.eus",
     "valid": true,
     "location": "euskadi.eus",
     "warnings": [],
@@ -367,6 +367,11 @@
         "value": [
           {
             "scheme": "mailto",
+            "address": "dmarc_rua@emaildefense.proofpoint.com",
+            "size_limit": null
+          },
+          {
+            "scheme": "mailto",
             "address": "rua@ejie.eus",
             "size_limit": null
           }
@@ -375,6 +380,11 @@
       },
       "ruf": {
         "value": [
+          {
+            "scheme": "mailto",
+            "address": "dmarc_ruf@emaildefense.proofpoint.com",
+            "size_limit": null
+          },
           {
             "scheme": "mailto",
             "address": "ruf@ejie.eus",

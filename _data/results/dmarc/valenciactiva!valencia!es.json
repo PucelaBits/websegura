@@ -21,9 +21,7 @@
     "record": "v=DMARC1; p=quarantine; rua=mailto:postmaster@valencia.es; ruf=mailto:postmaster@valencia.es; fo=1",
     "valid": true,
     "location": "valencia.es",
-    "warnings": [
-      "Failed to retrieve MX records for the domain of ruf email address postmaster@valencia.es - The resolution lifetime expired after 3.100 seconds: Server Do53:1.0.0.1@53 answered The DNS operation timed out."
-    ],
+    "warnings": [],
     "tags": {
       "v": {
         "value": "DMARC1",
@@ -44,7 +42,13 @@
         "explicit": true
       },
       "ruf": {
-        "value": "mailto:postmaster@valencia.es",
+        "value": [
+          {
+            "scheme": "mailto",
+            "address": "postmaster@valencia.es",
+            "size_limit": null
+          }
+        ],
         "explicit": true
       },
       "fo": {

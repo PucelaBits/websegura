@@ -4,41 +4,27 @@
   "dnssec": false,
   "ns": {
     "hostnames": [
-      "dns2.cloudunificado.com",
-      "dns1.cloudunificado.com"
+      "ns-105.awsdns-13.com",
+      "ns-1190.awsdns-20.org",
+      "ns-1682.awsdns-18.co.uk",
+      "ns-942.awsdns-53.net"
     ],
     "warnings": []
   },
   "mx": {
     "hosts": [
       {
-        "preference": 5,
-        "hostname": "mx1-eu1.ppe-hosted.com",
-        "addresses": [
-          "185.132.181.16",
-          "91.209.104.155"
-        ]
-      },
-      {
-        "preference": 5,
-        "hostname": "mx2-eu1.ppe-hosted.com",
-        "addresses": [
-          "185.132.181.17",
-          "91.209.104.156"
-        ]
-      },
-      {
         "preference": 10,
         "hostname": "mxa-00656c01.gslb.pphosted.com",
         "addresses": [
-          "143.55.148.219"
+          "66.159.232.193"
         ]
       },
       {
         "preference": 10,
         "hostname": "mxb-00656c01.gslb.pphosted.com",
         "addresses": [
-          "66.159.232.193"
+          "143.55.148.219"
         ]
       },
       {
@@ -53,6 +39,22 @@
         "hostname": "mx08-00656c01.pphosted.com",
         "addresses": [
           "143.55.148.219"
+        ]
+      },
+      {
+        "preference": 30,
+        "hostname": "mx1-eu1.ppe-hosted.com",
+        "addresses": [
+          "185.132.181.16",
+          "91.209.104.155"
+        ]
+      },
+      {
+        "preference": 30,
+        "hostname": "mx2-eu1.ppe-hosted.com",
+        "addresses": [
+          "185.132.181.17",
+          "91.209.104.156"
         ]
       }
     ],

@@ -4,8 +4,8 @@
   "dnssec": false,
   "ns": {
     "hostnames": [
-      "ns1075.ui-dns.de",
       "ns1075.ui-dns.com",
+      "ns1075.ui-dns.de",
       "ns1075.ui-dns.org",
       "ns1075.ui-dns.biz"
     ],
@@ -17,32 +17,32 @@
         "preference": 1,
         "hostname": "aspmx.l.google.com",
         "addresses": [
-          "192.178.210.27",
-          "2607:f8b0:4001:c74::1b"
+          "172.217.72.27",
+          "2607:f8b0:4023:101b::1b"
         ]
       },
       {
         "preference": 5,
         "hostname": "alt1.aspmx.l.google.com",
         "addresses": [
-          "192.178.233.27",
-          "2607:f8b0:4023:3805::1b"
+          "142.251.96.26",
+          "2607:f8b0:4003:c4a::1a"
         ]
       },
       {
         "preference": 5,
         "hostname": "alt2.aspmx.l.google.com",
         "addresses": [
-          "192.179.25.27",
-          "2607:f8b0:4023:3c03::1a"
+          "192.178.233.26",
+          "2607:f8b0:4023:3805::1b"
         ]
       },
       {
         "preference": 10,
         "hostname": "aspmx2.googlemail.com",
         "addresses": [
-          "192.178.233.26",
-          "2607:f8b0:4023:3805::1b"
+          "142.251.96.27",
+          "2607:f8b0:4003:c4a::1b"
         ]
       }
     ],

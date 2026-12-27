@@ -4,8 +4,8 @@
   "dnssec": false,
   "ns": {
     "hostnames": [
-      "dns2.nominalia.com",
-      "dns1.nominalia.com"
+      "dns1.nominalia.com",
+      "dns2.nominalia.com"
     ],
     "warnings": []
   },
@@ -15,29 +15,37 @@
         "preference": 1,
         "hostname": "aspmx.l.google.com",
         "addresses": [
-          "2607:f8b0:4001:c00::1a",
-          "74.125.69.27"
+          "172.253.135.26",
+          "2607:f8b0:4023:1004::1a"
         ]
       },
       {
         "preference": 5,
         "hostname": "alt1.aspmx.l.google.com",
         "addresses": [
-          "192.178.233.26",
-          "2607:f8b0:4023:3805::1a"
+          "142.251.96.26",
+          "2607:f8b0:4003:c4a::1b"
         ]
       },
       {
         "preference": 5,
         "hostname": "alt2.aspmx.l.google.com",
         "addresses": [
-          "192.179.25.27",
-          "2607:f8b0:4023:3c03::1b"
+          "192.178.233.26",
+          "2607:f8b0:4023:3805::1a"
         ]
       },
       {
         "preference": 10,
         "hostname": "aspmx2.googlemail.com",
+        "addresses": [
+          "142.251.96.27",
+          "2607:f8b0:4003:c4a::1b"
+        ]
+      },
+      {
+        "preference": 10,
+        "hostname": "aspmx3.googlemail.com",
         "addresses": [
           "192.178.233.27",
           "2607:f8b0:4023:3805::1a"
@@ -45,18 +53,10 @@
       },
       {
         "preference": 10,
-        "hostname": "aspmx3.googlemail.com",
-        "addresses": [
-          "192.179.25.26",
-          "2607:f8b0:4023:3c03::1a"
-        ]
-      },
-      {
-        "preference": 10,
         "hostname": "aspmx4.googlemail.com",
         "addresses": [
           "172.253.149.27",
-          "2607:f8b0:4024:c0f::1b"
+          "2607:f8b0:4024:c0f::1a"
         ]
       },
       {

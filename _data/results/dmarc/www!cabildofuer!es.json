@@ -10,8 +10,71 @@
     "warnings": []
   },
   "mx": {
-    "hosts": [],
-    "error": "The resolution lifetime expired after 3.100 seconds: Server Do53:1.0.0.1@53 answered The DNS operation timed out."
+    "hosts": [
+      {
+        "preference": 0,
+        "hostname": "mxa-009df901.gslb.pphosted.com",
+        "addresses": [
+          "66.159.246.35"
+        ]
+      },
+      {
+        "preference": 0,
+        "hostname": "mxb-009df901.gslb.pphosted.com",
+        "addresses": [
+          "66.159.246.35"
+        ]
+      },
+      {
+        "preference": 1,
+        "hostname": "mail.cabildofuer.es",
+        "addresses": [
+          "185.73.173.33",
+          "185.73.173.41"
+        ]
+      },
+      {
+        "preference": 5,
+        "hostname": "alt1.aspmx.l.google.com",
+        "addresses": [
+          "142.251.96.26",
+          "2607:f8b0:4003:c4a::1b"
+        ]
+      },
+      {
+        "preference": 5,
+        "hostname": "alt2.aspmx.l.google.com",
+        "addresses": [
+          "192.178.233.26",
+          "2607:f8b0:4023:3805::1b"
+        ]
+      },
+      {
+        "preference": 5,
+        "hostname": "aspmx.l.google.com",
+        "addresses": [
+          "142.250.115.27",
+          "2607:f8b0:4023:1017::1b"
+        ]
+      },
+      {
+        "preference": 10,
+        "hostname": "aspmx2.googlemail.com",
+        "addresses": [
+          "142.251.96.26",
+          "2607:f8b0:4003:c4a::1a"
+        ]
+      },
+      {
+        "preference": 10,
+        "hostname": "aspmx3.googlemail.com",
+        "addresses": [
+          "192.178.233.26",
+          "2607:f8b0:4023:3805::1a"
+        ]
+      }
+    ],
+    "warnings": []
   },
   "spf": {
     "record": "v=spf1 ip4:194.224.243.22 ip4:185.73.173.32/28 include:_spf.google.com include:spf-009df901.pphosted.com ~all",

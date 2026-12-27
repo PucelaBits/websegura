@@ -4,16 +4,24 @@
   "dnssec": false,
   "ns": {
     "hostnames": [
-      "aitana.cpd.ua.es",
-      "tabarca.cpd.ua.es",
       "chico.rediris.es",
+      "tabarca.cpd.ua.es",
+      "aitana.cpd.ua.es",
       "sun.rediris.es"
     ],
     "warnings": []
   },
   "mx": {
-    "hosts": [],
-    "error": "All nameservers failed to answer the query 5.233.145.193.in-addr.arpa. IN PTR: Server Do53:1.0.0.1@53 answered SERVFAIL"
+    "hosts": [
+      {
+        "preference": 10,
+        "hostname": "aitana.cpd.ua.es",
+        "addresses": [
+          "193.145.233.5"
+        ]
+      }
+    ],
+    "warnings": []
   },
   "spf": {
     "record": "v=spf1 ip4:193.145.233.5 ip4:193.145.233.9 ~all",

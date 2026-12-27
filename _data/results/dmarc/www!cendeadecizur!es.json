@@ -12,8 +12,56 @@
     "warnings": []
   },
   "mx": {
-    "hosts": [],
-    "error": "The resolution lifetime expired after 3.100 seconds: Server Do53:1.0.0.1@53 answered The DNS operation timed out."
+    "hosts": [
+      {
+        "preference": 1,
+        "hostname": "aspmx.l.google.com",
+        "addresses": [
+          "142.251.186.26",
+          "2607:f8b0:4023:1013::1b"
+        ]
+      },
+      {
+        "preference": 5,
+        "hostname": "alt1.aspmx.l.google.com",
+        "addresses": [
+          "142.251.96.27",
+          "2607:f8b0:4003:c4a::1b"
+        ]
+      },
+      {
+        "preference": 5,
+        "hostname": "alt2.aspmx.l.google.com",
+        "addresses": [
+          "192.178.233.27",
+          "2607:f8b0:4023:3805::1b"
+        ]
+      },
+      {
+        "preference": 10,
+        "hostname": "alt3.aspmx.l.google.com",
+        "addresses": [
+          "172.253.149.26",
+          "2607:f8b0:4024:c0f::1a"
+        ]
+      },
+      {
+        "preference": 10,
+        "hostname": "alt4.aspmx.l.google.com",
+        "addresses": [
+          "142.250.96.27",
+          "2607:f8b0:4023:403::1b"
+        ]
+      },
+      {
+        "preference": 15,
+        "hostname": "c2f7gejjrnflylkqfbjeefub4ucleo6c3lqmlzbmn3siv5abe5fa.mx-verification.google.com",
+        "addresses": []
+      }
+    ],
+    "warnings": [
+      "The domain c2f7gejjrnflylkqfbjeefub4ucleo6c3lqmlzbmn3siv5abe5fa.mx-verification.google.com does not exist"
+    ]
   },
   "spf": {
     "record": "v=spf1 include:_spf.google.com include:amazonses.com ~all",

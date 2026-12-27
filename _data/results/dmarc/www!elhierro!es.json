@@ -4,10 +4,10 @@
   "dnssec": false,
   "ns": {
     "hostnames": [
-      "ns4.ascio.com",
       "ns1.ascio.com",
       "ns3.ascio.com",
-      "ns2.ascio.com"
+      "ns2.ascio.com",
+      "ns4.ascio.com"
     ],
     "warnings": []
   },
@@ -18,13 +18,13 @@
         "hostname": "elhierro-es.mail.protection.outlook.com",
         "addresses": [
           "2a01:111:f403:c967::c",
-          "2a01:111:f403:ca04::10",
-          "2a01:111:f403:ca21::a",
-          "2a01:111:f403:ca21::c",
-          "52.101.103.137",
-          "52.101.209.153",
-          "52.101.209.31",
-          "52.101.91.162"
+          "2a01:111:f403:ca04::b",
+          "2a01:111:f403:ca04::c",
+          "2a01:111:f403:ca21::8",
+          "52.101.103.140",
+          "52.101.185.21",
+          "52.101.209.28",
+          "52.101.91.159"
         ]
       },
       {
@@ -38,7 +38,7 @@
         "preference": 60,
         "hostname": "mxb.mailgun.org",
         "addresses": [
-          "34.36.182.139"
+          "34.149.254.5"
         ]
       }
     ],

@@ -4,8 +4,8 @@
   "dnssec": false,
   "ns": {
     "hostnames": [
-      "dns10.ovh.net",
-      "ns10.ovh.net"
+      "ns10.ovh.net",
+      "dns10.ovh.net"
     ],
     "warnings": []
   },
@@ -15,21 +15,29 @@
         "preference": 1,
         "hostname": "aspmx.l.google.com",
         "addresses": [
-          "2607:f8b0:4001:c56::1b",
-          "74.125.201.27"
+          "142.250.113.27",
+          "2607:f8b0:4023:1004::1b"
         ]
       },
       {
         "preference": 5,
         "hostname": "alt1.aspmx.l.google.com",
         "addresses": [
-          "192.178.233.26",
-          "2607:f8b0:4023:3805::1a"
+          "142.251.96.26",
+          "2607:f8b0:4003:c4a::1a"
         ]
       },
       {
         "preference": 5,
         "hostname": "alt2.aspmx.l.google.com",
+        "addresses": [
+          "192.178.233.26",
+          "2607:f8b0:4023:3805::1a"
+        ]
+      },
+      {
+        "preference": 10,
+        "hostname": "alt3.aspmx.l.google.com",
         "addresses": [
           "172.253.149.26",
           "2607:f8b0:4024:c0f::1b"
@@ -37,18 +45,10 @@
       },
       {
         "preference": 10,
-        "hostname": "alt3.aspmx.l.google.com",
+        "hostname": "alt4.aspmx.l.google.com",
         "addresses": [
           "142.250.96.27",
           "2607:f8b0:4023:403::1a"
-        ]
-      },
-      {
-        "preference": 10,
-        "hostname": "alt4.aspmx.l.google.com",
-        "addresses": [
-          "142.250.96.26",
-          "2607:f8b0:4023:2c05::1b"
         ]
       }
     ],

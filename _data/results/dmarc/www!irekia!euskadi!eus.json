@@ -137,7 +137,7 @@
     }
   },
   "dmarc": {
-    "record": "v=DMARC1; p=none; fo=1; rua=mailto:rua@ejie.eus; ruf=mailto:ruf@ejie.eus",
+    "record": "v=DMARC1;p=none;fo=1;rua=mailto:dmarc_rua@emaildefense.proofpoint.com,mailto:rua@ejie.eus;ruf=mailto:dmarc_ruf@emaildefense.proofpoint.com,mailto:ruf@ejie.eus",
     "valid": true,
     "location": "euskadi.eus",
     "warnings": [],
@@ -160,6 +160,11 @@
         "value": [
           {
             "scheme": "mailto",
+            "address": "dmarc_rua@emaildefense.proofpoint.com",
+            "size_limit": null
+          },
+          {
+            "scheme": "mailto",
             "address": "rua@ejie.eus",
             "size_limit": null
           }
@@ -168,6 +173,11 @@
       },
       "ruf": {
         "value": [
+          {
+            "scheme": "mailto",
+            "address": "dmarc_ruf@emaildefense.proofpoint.com",
+            "size_limit": null
+          },
           {
             "scheme": "mailto",
             "address": "ruf@ejie.eus",
