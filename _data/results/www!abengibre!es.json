@@ -1,11 +1,11 @@
 {
-  "id": 143039838,
+  "id": 143269393,
   "algorithm_version": 6,
-  "scanned_at": "2026-12-28T04:05:47.410Z",
+  "scanned_at": "2026-12-29T05:26:46.877Z",
   "error": null,
-  "grade": "D-",
+  "grade": "D",
   "response_headers": {
-    "date": "Mon, 28 Dec 2026 04:05:51 GMT",
+    "date": "Tue, 29 Dec 2026 05:26:50 GMT",
     "vary": "User-Agent,Accept-Encoding",
     "pragma": "no-cache",
     "server": "volt-adc",
@@ -19,13 +19,14 @@
     "referrer-policy": "strict-origin-when-cross-origin",
     "x-frame-options": "SAMEORIGIN",
     "permissions-policy": "camera=(self), microphone=(self), geolocation=(), payment=(), usb=()",
+    "reporting-endpoints": "apache-csp=\"/.well-known/csp-report\"",
     "x-volterra-location": "wes-sea",
     "x-content-type-options": "nosniff",
+    "content-security-policy": "frame-ancestors 'self'; object-src 'none'; base-uri 'self'; upgrade-insecure-requests; report-uri /.well-known/csp-report; report-to apache-csp",
     "strict-transport-security": "max-age=31536000",
-    "x-envoy-upstream-service-time": "1787",
-    "content-security-policy-report-only": "frame-ancestors 'self'; object-src 'none'; base-uri 'self'; upgrade-insecure-requests"
+    "x-envoy-upstream-service-time": "1187"
   },
-  "score": 25,
+  "score": 30,
   "status_code": 200,
   "tests_failed": 2,
   "tests_passed": 10,
